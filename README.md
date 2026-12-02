@@ -1,5 +1,7 @@
 # LiteLLM gateway
 
+[![CI](https://github.com/G-aUr-aV/LiteLLM/actions/workflows/ci.yml/badge.svg)](https://github.com/G-aUr-aV/LiteLLM/actions/workflows/ci.yml)
+
 A local, Docker Compose-based AI gateway with PostgreSQL for model management,
 virtual keys and request records. Add API-key models or supported subscription
 providers behind a shared API. The default configuration has no model routes.
